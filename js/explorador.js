@@ -58,9 +58,7 @@
       desc: { pt: 'Games, roleplay, criação de universos, interfaces para jogos, projetos de comunidades, streaming e experiências interativas.',
               en: 'Games, roleplay, world-building, game interfaces, community projects, streaming and interactive experiences.' },
       itens: [
-        { nome: 'wyoming_rp.case', tipo: { pt: 'Case principal', en: 'Main case' }, ano: '2026', link: 'projetos/wyoming.html' },
-        { nome: 'ui-unificada_redm.case', tipo: { pt: 'Case', en: 'Case' }, ano: '2026' },
-        { nome: 'bugs_publicos_wyoming.log', tipo: { pt: 'QA · relatório', en: 'QA · report' }, ano: '2026' } ] }
+        { nome: 'bugs_publicos_wyoming.log', tipo: { pt: 'QA · relatório', en: 'QA · report' }, ano: '2026', link: 'projetos/qa-wyoming.html' } ] }
   ];
 
   var ICONE_DISCO = '<svg aria-hidden="true" width="22" height="16" viewBox="0 0 30 22"><rect x="1" y="5" width="28" height="13" rx="2" fill="#D4CCB0" stroke="#2C2A1E"/><rect x="4" y="11" width="13" height="2" fill="#8C8468"/><circle cx="24" cy="11.5" r="1.8" fill="#A3B35C"/></svg>';

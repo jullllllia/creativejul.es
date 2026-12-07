@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bugs públicos — jules.</title>
+<meta name="description" content="Bugs públicos: case de QA in-game no servidor Wyoming 1899 (RedM). 34 reports entre bugs e sugestões, reteste após cada correção. Projeto de Jullia Tavares (jules.).">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta property="og:title" content="Bugs públicos — jules.">
+<meta property="og:description" content="Bugs públicos: case de QA in-game no servidor Wyoming 1899 (RedM). 34 reports entre bugs e sugestões, reteste após cada correção. Projeto de Jullia Tavares (jules.).">
+<meta property="og:image" content="https://creativejul.es/img/compartilhar.jpg">
+<meta property="og:url" content="https://creativejul.es/projetos/qa-wyoming.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/estilo.css">
+<link rel="stylesheet" href="../css/projeto.css?v=2">
+<link rel="stylesheet" href="../css/qa.css">
+<script src="../js/idioma.js" defer></script>
+</head>
+<body>
+<div class="pagina">
+<header class="cabecalho">
+<a class="logo" href="../index.html" aria-label="jules. — início" data-en-label="jules. — home"><span class="glifo glifo-p" aria-hidden="true">             <span style="color: #5E6B33">.</span><span style="color: #A3B35C">-:</span>  
+            <span style="color: #5E6B33">.</span><span style="color: #EDEBDD">####</span><span style="color: #5E6B33">.</span>
+            <span style="color: #5E6B33">.</span><span style="color: #EDEBDD">*##+</span> 
+                  
+          <span style="color: #5E6B33">.</span><span style="color: #A3B35C">:---</span><span style="color: #5E6B33">.</span>  
+           <span style="color: #A3B35C">:</span><span style="color: #EDEBDD">###</span><span style="color: #5E6B33">.</span>  
+          <span style="color: #5E6B33">.</span><span style="color: #EDEBDD">*##+</span>   
+          <span style="color: #5E6B33">.</span><span style="color: #EDEBDD">###</span><span style="color: #5E6B33">.</span>   
+         <span style="color: #5E6B33">.</span><span style="color: #EDEBDD">*##*</span>    <span style="color: #A38A2E">.-</span><span style="color: #E4B028">=</span><span style="color: #A38A2E">:</span>
+         <span style="color: #5E6B33">.</span><span style="color: #EDEBDD">###</span><span style="color: #5E6B33">.</span>    <span style="color: #A38A2E">..</span><span style="color: #E4B028">####=</span>
+         <span style="color: #EDEBDD">*##*</span>     <span style="color: #E4B028">+###</span><span style="color: #A38A2E">.</span>
+        <span style="color: #5E6B33">.</span><span style="color: #EDEBDD">###</span><span style="color: #5E6B33">.</span>     
+  <span style="color: #A3B35C">-</span><span style="color: #EDEBDD">##*</span><span style="color: #5E6B33">..</span><span style="color: #EDEBDD">*##</span><span style="color: #A3B35C">:</span>      
+  <span style="color: #A3B35C">=</span><span style="color: #EDEBDD">###</span><span style="color: #A3B35C">:=</span><span style="color: #EDEBDD">#+</span><span style="color: #5E6B33">.</span>       
+   <span style="color: #5E6B33">.</span><span style="color: #A3B35C">:::</span><span style="color: #5E6B33">.</span>          </span></a>
+<nav class="menu" aria-label="Principal" data-en-label="Main">
+<a href="../index.html"><span class="n">01</span> <span data-en="HOME">INÍCIO</span></a>
+<a href="../index.html#pastas" aria-current="page"><span class="n">02</span> <span data-en="PROJECTS">PROJETOS</span></a>
+<a href="../sobre.html"><span class="n">03</span> <span data-en="ABOUT">SOBRE</span></a>
+<a href="../contato.html"><span class="n">04</span> <span data-en="CONTACT">CONTATO</span></a>
+</nav>
+<div class="cab-dir">
+<div class="idioma" role="group" aria-label="Idioma" data-en-label="Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button>/<button type="button" data-lang="en" aria-pressed="false">EN</button></div></div>
+</header>
+<main>
+<section class="proj-topo" aria-labelledby="proj-titulo">
+<nav class="caminho" aria-label="Caminho"><a href="../index.html#pastas">P:</a><span class="barra" aria-hidden="true">\</span><span>BUGS_PUBLICOS_WYOMING.LOG</span></nav>
+<div class="proj-grid">
+<div class="proj-texto">
+<p class="categoria">QA · TESTE DE JOGO</p>
+<h1 id="proj-titulo" class="titulo"><span class="bl" style="--b: 1.7px">Bugs públicos<span class="ponto">.</span></span></h1>
+<p class="subtitulo">QA in-game no servidor Wyoming 1899</p>
+<p class="resumo">Durante dois meses jogando no Wyoming 1899, servidor de RedM, com olhar de QA, explorei os sistemas do servidor, reproduzi cada problema em situações diferentes, documentei bugs e sugestões no sistema de <em>bugs públicos</em> do site e, depois de cada correção, testei de novo para confirmar que estava resolvido.</p>
+</div>
+<dl class="ficha">
+<div><dt>SERVIDOR</dt><dd>Wyoming 1899 · RedM</dd></div>
+<div><dt>PERÍODO</dt><dd>Set – dez 2026</dd></div>
+<div><dt>MEU PAPEL</dt><dd>QA in-game · reteste de correções<br>sugestões de UX</dd></div>
+<div><dt>ENTREGAS</dt><dd>18 bug reports · 16 sugestões de melhoria</dd></div>
+<div><dt>FERRAMENTAS</dt><dd>RedM · console F8 · sistema de bugs públicos</dd></div>
+</dl>
+</div>
+</section>
+
+<div class="qa-numeros" role="list">
+<div role="listitem"><b>34</b><span>reports enviados</span></div>
+<div role="listitem"><b>9</b><span>bugs resolvidos e retestados</span></div>
+<div role="listitem"><b>7</b><span>sugestões implementadas</span></div>
+<div role="listitem"><b>~2<small> dias</small></b><span>tempo típico até a correção</span></div>
+</div>
+
+<div class="janela qa-janela">
+<div class="barra-titulo"><span>bugs_publicos_wyoming.log — Bloco de notas</span><span class="botoes-janela" aria-hidden="true"><span></span><span></span><span></span></span></div>
+<div class="qa-corpo">
+
+<section class="qa-secao" aria-labelledby="s1">
+<h2 id="s1"><span class="n">01</span> Como testei</h2>
+<p class="qa-intro">Um ciclo que repeti em cada sistema do servidor, do jeito que um jogador usaria.</p>
+<ol class="qa-fluxo">
+<li><b>Explorar</b><span>Usar o sistema como jogador, em situações do dia a dia do RP.</span></li>
+<li><b>Reproduzir</b><span>Repetir o problema em cenários diferentes para isolar a causa.</span></li>
+<li><b>Documentar</b><span>Registrar no site: o que fiz, o que esperava e o que aconteceu.</span></li>
+<li><b>Acompanhar</b><span>Responder a equipe com detalhes até a correção.</span></li>
+<li><b>Retestar</b><span>Testar de novo depois do conserto para confirmar.</span></li>
+</ol>
+</section>
+
+<section class="qa-secao" aria-labelledby="s2">
+<h2 id="s2"><span class="n">02</span> Relatório por sistema</h2>
+<p class="qa-intro">Os 34 reports, de 29 de setembro a 1º de dezembro de 2026, separados pela parte do servidor que afetavam.</p>
+<div class="qa-tabela-box">
+<table class="qa-tabela qa-sistemas">
+<caption class="sr-only">Reports por sistema do servidor</caption>
+<thead><tr><th>Sistema</th><th>Bugs</th><th>Sugestões</th><th>Resolvidos ou implementados</th></tr></thead>
+<tbody>
+<tr><td>Animações, emotes e props</td><td>5</td><td>3</td><td><span class="barra-res" aria-hidden="true"><span class="ok" style="width:50%"></span><span class="and" style="width:25%"></span></span><span class="res-num">4 de 8</span></td></tr>
+<tr><td>Saloon e economia</td><td>3</td><td>4</td><td><span class="barra-res" aria-hidden="true"><span class="ok" style="width:57%"></span><span class="and" style="width:14%"></span></span><span class="res-num">4 de 7</span></td></tr>
+<tr><td>HUD e interfaces</td><td>2</td><td>3</td><td><span class="barra-res" aria-hidden="true"><span class="ok" style="width:60%"></span><span class="and" style="width:0%"></span></span><span class="res-num">3 de 5</span></td></tr>
+<tr><td>Móveis, roupas e lojas</td><td>4</td><td>1</td><td><span class="barra-res" aria-hidden="true"><span class="ok" style="width:60%"></span><span class="and" style="width:0%"></span></span><span class="res-num">3 de 5</span></td></tr>
+<tr><td>Estabilidade e crashes</td><td>4</td><td>0</td><td><span class="barra-res" aria-hidden="true"><span class="ok" style="width:25%"></span><span class="and" style="width:25%"></span></span><span class="res-num">1 de 4</span></td></tr>
+<tr><td>Sistemas novos</td><td>0</td><td>5</td><td><span class="barra-res" aria-hidden="true"><span class="ok" style="width:20%"></span><span class="and" style="width:0%"></span></span><span class="res-num">1 de 5</span></td></tr>
+</tbody>
+</table>
+</div>
+<p class="qa-legenda"><span class="leg ok"></span>resolvido ou implementado <span class="leg and"></span>em correção ou desenvolvimento</p>
+</section>
+
+<section class="qa-secao" aria-labelledby="s3">
+<h2 id="s3"><span class="n">03</span> Bugs em destaque</h2>
+<p class="qa-intro">Reescritos no formato de bug report, a partir do que registrei no servidor.</p>
+<div class="qa-bugs">
+<article class="qa-bug">
+<header><span class="bug-id">#139</span><span class="st st-ok">resolvido · retestado ✓</span></header>
+<h3>Usar o caderno de anotações deixa o personagem flutuando</h3>
+<dl class="bug-ficha"><div><dt>Onde</dt><dd>Item caderno de anotações</dd></div><div><dt>Correção em</dt><dd>menos de 1 dia</dd></div></dl>
+<h4>Passos para reproduzir</h4>
+<ol><li>Montar no cavalo e abrir o caderno</li><li>Repetir durante uma animação de fumar, sem cancelar</li><li>Repetir parado, sem nenhuma animação</li></ol>
+<div class="bug-compara"><div><h4>Esperado</h4><p>O caderno abre e fecha sem mudar a posição do personagem.</p></div><div><h4>Obtido</h4><p>Nos três cenários o personagem desce do cavalo ou fica flutuando e, ao fechar o caderno, cai e perde vida.</p></div></div>
+</article>
+<article class="qa-bug">
+<header><span class="bug-id">#133</span><span class="st st-ok">resolvido · retestado ✓</span></header>
+<h3>Mesa de blackjack do andar de cima pode ser usada do andar de baixo</h3>
+<dl class="bug-ficha"><div><dt>Onde</dt><dd>Saloon · mesa de blackjack</dd></div><div><dt>Correção em</dt><dd>30 dias</dd></div></dl>
+<h4>Passos para reproduzir</h4>
+<ol><li>Entrar no saloon pelo térreo</li><li>Ficar embaixo da mesa de blackjack do andar de cima</li><li>Interagir com a mesa</li></ol>
+<div class="bug-compara"><div><h4>Esperado</h4><p>A mesa só pode ser usada por quem está ao lado dela.</p></div><div><h4>Obtido</h4><p>A interação funciona pelo andar de baixo e o jogo buga.</p></div></div>
+</article>
+<article class="qa-bug">
+<header><span class="bug-id">#134</span><span class="st st-ok">resolvido · retestado ✓</span></header>
+<h3>Tecla de atalho de animação saca a arma</h3>
+<dl class="bug-ficha"><div><dt>Onde</dt><dd>Atalhos de emote · tecla 1</dd></div><div><dt>Correção em</dt><dd>2 dias</dd></div></dl>
+<h4>Passos para reproduzir</h4>
+<ol><li>Configurar uma animação na tecla 1</li><li>Apertar a tecla 1</li></ol>
+<div class="bug-compara"><div><h4>Esperado</h4><p>O personagem faz a animação.</p></div><div><h4>Obtido</h4><p>O personagem saca a arma.</p></div></div>
+</article>
+<article class="qa-bug">
+<header><span class="bug-id">#246</span><span class="st st-ok">resolvido · retestado ✓</span></header>
+<h3>Nome personalizado da receita não aparece na vitrine</h3>
+<dl class="bug-ficha"><div><dt>Onde</dt><dd>Saloon · vitrine</dd></div><div><dt>Correção em</dt><dd>3 dias</dd></div></dl>
+<h4>Passos para reproduzir</h4>
+<ol><li>Renomear uma receita do saloon</li><li>Colocar o prato na vitrine</li></ol>
+<div class="bug-compara"><div><h4>Esperado</h4><p>A vitrine mostra o nome novo.</p></div><div><h4>Obtido</h4><p>A vitrine mostra o nome original da receita.</p></div></div>
+</article>
+</div>
+</section>
+
+<section class="qa-secao" aria-labelledby="s4">
+<h2 id="s4"><span class="n">04</span> Melhorias que propus</h2>
+<p class="qa-intro">Sugestões de experiência e interface que saíram do teste e foram implementadas no servidor.</p>
+<div class="qa-bugs">
+<article class="qa-melhoria">
+<header><span class="bug-id">#60</span><span class="st st-ok">implementada</span></header>
+<h3>Preparo de receitas do saloon</h3>
+<h4>O problema</h4><p>O preparo era lento e só uma receita por vez: uma bebida de 3 horas na fila travava todos os pratos, e os clientes reclamavam da demora.</p>
+<h4>O que propus</h4><p>Diminuir o tempo de preparo e trocar a fila única por várias receitas ao mesmo tempo, com um limite.</p>
+</article>
+<article class="qa-melhoria">
+<header><span class="bug-id">#35</span><span class="st st-ok">implementada</span></header>
+<h3>Interface de gestão do negócio</h3>
+<h4>O problema</h4><p>Repor o estoque do NPC e acompanhar o estoque do saloon funcionava, mas não era intuitivo.</p>
+<h4>O que propus</h4><p>Uma interface mais visual para reabastecer e acompanhar o estoque, dentro do padrão do servidor.</p>
+</article>
+<article class="qa-melhoria">
+<header><span class="bug-id">#27</span><span class="st st-ok">implementada</span></header>
+<h3>Revenda de móveis</h3>
+<h4>O problema</h4><p>O jogador comprava um móvel, descobria que não cabia na propriedade e ficava sem saída.</p>
+<h4>O que propus</h4><p>Permitir vender de volta o móvel comprado, por um valor um pouco menor.</p>
+</article>
+<article class="qa-melhoria">
+<header><span class="bug-id">#295</span><span class="st st-ok">implementada</span></header>
+<h3>Ações junto com emotes</h3>
+<h4>O problema</h4><p>Comer, beber ou fumar cancelava os emotes, e com cigarro na boca algumas interfaces ficavam bloqueadas.</p>
+<h4>O que propus</h4><p>Permitir usar essas ações junto com os emotes, sem travar as interações.</p>
+</article>
+</div>
+</section>
+
+<section class="qa-secao" aria-labelledby="s5">
+<h2 id="s5"><span class="n">05</span> O que aprendi</h2>
+<ul class="qa-aprendi">
+<li>Reproduzir um bug em mais de um cenário ajuda a equipe a achar a causa muito mais rápido.</li>
+<li>Um report claro, com esperado e obtido, vira correção em dias, não em semanas.</li>
+<li>Retestar depois do conserto fecha o ciclo e pega o que pode voltar.</li>
+<li>Muito "bug" na verdade é problema de experiência: olhar de UX também é QA.</li>
+</ul>
+</section>
+
+</div>
+</div>
+
+<nav class="outros" aria-label="Outros projetos">
+<a href="beatriz-grassi.html"><span class="dir">← ANTERIOR</span><span class="nome">Beatriz Grassi</span></a>
+<a class="proximo" href="medicinas-do-tempo.html"><span class="dir">PRÓXIMO PROJETO →</span><span class="nome">Medicinas do Tempo</span></a>
+</nav>
+</main>
+</div>
+</body>
+</html>
