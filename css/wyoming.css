@@ -1,0 +1,24 @@
+/* wyoming.css — bloco "O que mudou" (antes e depois) da página do site do Wyoming */
+.wy-unif { padding: 0 var(--margem) 72px; }
+.wy-unif-t { margin: 0 0 24px; font-family: var(--f-titulo); font-weight: 600; letter-spacing: -0.05em; font-size: clamp(32px, 4vw, 52px); line-height: 1; filter: blur(0.9px); }
+.wy-antes-depois { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 24px; align-items: stretch; }
+.wy-col { padding: 28px; border: 1px solid var(--musgo-escuro); min-width: 0; }
+.wy-depois { border-color: var(--musgo); background: rgba(94,107,51,0.12); }
+.wy-rot { margin: 0 0 16px; font-size: 12px; letter-spacing: 0.1em; color: var(--broto); }
+.wy-depois .wy-rot { color: var(--ouro); }
+.wy-txt { margin: 0 0 14px; font-size: 14px; line-height: 1.6; color: var(--papel); }
+.wy-col ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 1.5; color: var(--papel-2); }
+.wy-col li { position: relative; padding-left: 22px; }
+.wy-antes li::before { content: "×"; position: absolute; left: 0; color: var(--musgo); }
+.wy-depois li::before { content: ""; position: absolute; left: 2px; top: 0.55em; width: 8px; height: 8px; background: var(--ouro); }
+.wy-seta { align-self: center; font-size: 28px; color: var(--ouro); }
+@media (max-width: 900px) {
+  .wy-antes-depois { grid-template-columns: 1fr; }
+  .wy-seta { justify-self: center; transform: rotate(90deg); }
+}
+.proj-botoes { display: flex; flex-wrap: wrap; gap: 12px; }
+.proj-botoes .ao-vivo { align-self: auto; }
+.wy-print { margin: 0 0 20px; }
+.wy-print img { display: block; width: 100%; height: auto; border: 1px solid var(--musgo-escuro); filter: grayscale(0.35); }
+.wy-print figcaption { margin-top: 8px; font-size: 11px; letter-spacing: 0.04em; color: var(--broto); }
+.wy-depois .wy-print img { filter: none; border-color: var(--musgo); }

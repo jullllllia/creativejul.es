@@ -107,3 +107,6 @@
 
 @media (max-width: 900px) { .qa-fluxo { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .qa-fluxo { grid-template-columns: 1fr; } }
+
+/* botões do topo (site ao vivo, link entre os cases) */
+.proj-botoes { display: flex; flex-wrap: wrap; gap: 12px; }
