@@ -1,0 +1,35 @@
+/* apps.css — páginas dos aplicativos (Quites, soulmate): marca, telas de celular e lista de recursos */
+.proj-botoes { display: flex; flex-wrap: wrap; gap: 12px; }
+.proj-botoes .ao-vivo { align-self: auto; }
+.app-h2 { margin: 0; font-family: var(--f-titulo); font-weight: 600; letter-spacing: -0.05em; font-size: clamp(32px, 4vw, 52px); line-height: 1; filter: blur(0.9px); }
+.app-marca { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px; align-items: center; margin: 0 var(--margem) 72px; padding: 56px; border: 1px solid var(--musgo-escuro); }
+.app-quites { background: radial-gradient(60% 90% at 15% 30%, rgba(213,255,64,0.10), transparent 70%), radial-gradient(50% 80% at 90% 80%, rgba(123,92,255,0.18), transparent 70%), #0E0E11; }
+.app-logo { display: block; width: 100%; height: auto; }
+.app-marca-txt { margin: 0; font-size: 15px; line-height: 1.7; color: var(--papel-2); }
+.app-marca-txt em { font-style: normal; color: var(--broto); }
+.app-telas-sec, .app-recursos-sec { padding: 0 var(--margem) 72px; }
+.app-sec-cab { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 28px; }
+.app-nota { margin: 0; font-size: 12px; letter-spacing: 0.06em; color: var(--broto); }
+.app-telas { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
+.app-tela { margin: 0; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.app-tela img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--musgo-escuro); box-shadow: 0 18px 40px rgba(0,0,0,0.45); }
+.app-tela figcaption { display: flex; flex-direction: column; gap: 4px; font-size: 12px; line-height: 1.45; color: var(--papel-2); }
+.app-tela figcaption b { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ouro); font-weight: 500; }
+.app-recursos { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--musgo-escuro); border: 1px solid var(--musgo-escuro); }
+.app-recursos li { display: flex; flex-direction: column; gap: 8px; padding: 24px; background: var(--noite); }
+.app-recursos b { font-family: var(--f-titulo); font-weight: 600; letter-spacing: -0.03em; font-size: 22px; color: var(--papel); }
+.app-recursos span { font-size: 13px; line-height: 1.6; color: var(--papel-2); }
+@media (max-width: 1100px) {
+  .app-telas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .app-recursos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .app-marca { grid-template-columns: 1fr; padding: 28px; gap: 24px; }
+  .app-telas { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; }
+  .app-tela { flex: 0 0 62%; scroll-snap-align: start; }
+  .app-recursos { grid-template-columns: 1fr; }
+}
+.app-soulmate { background: #F4ECDD; border-color: #D9CBB0; }
+.app-soulmate .app-logo { mix-blend-mode: multiply; }
+.app-soulmate .app-marca-txt { color: #3B2A1E; }
+.app-soulmate .app-marca-txt em { color: #D63A2F; }

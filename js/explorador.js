@@ -28,7 +28,14 @@
         // este próprio site, com estrelinha e o aviso [você está aqui]
         { nome: 'creativejul.es', tipo: { pt: 'Site', en: 'Website' }, ano: '2026', link: 'processo-criativo.html', estrela: true, aqui: { pt: '[vc está aqui]', en: '[you are here]' } },
         { nome: 'site_wyoming.html', tipo: { pt: 'Site', en: 'Website' }, ano: '2026', link: 'projetos/wyoming.html' },
-        { nome: 'portfolio_beatriz-grassi.html', tipo: { pt: 'Site', en: 'Website' }, ano: '2026', link: 'projetos/beatriz-grassi.html' } ] },
+        { nome: 'portfolio_beatriz-grassi.html', tipo: { pt: 'Site', en: 'Website' }, ano: '2026', link: 'projetos/beatriz-grassi.html' },
+        { nome: 'aplicativos', tipo: { pt: 'Pasta de arquivos', en: 'File folder' }, ano: '—', pasta: 'C:\\aplicativos' } ] },
+    { caminho: 'C:\\aplicativos', nivel: 1, rotulo: { pt: 'aplicativos', en: 'apps' }, titulo: { pt: 'Aplicativos', en: 'Apps' },
+      desc: { pt: 'Apps que desenhei e programei do zero: da marca à interface, do banco de dados ao app instalado no celular.',
+              en: 'Apps I designed and built from scratch: from brand to interface, from database to the app on your phone.' },
+      itens: [
+        { nome: 'quites.app', tipo: { pt: 'App · PWA', en: 'App · PWA' }, ano: '2026', link: 'projetos/quites.html' },
+        { nome: 'soulmate.app', tipo: { pt: 'App · PWA', en: 'App · PWA' }, ano: '2026', link: 'projetos/soulmate.html' } ] },
     { caminho: 'D:', nivel: 0, rotulo: { pt: 'DESIGN (D:)', en: 'DESIGN (D:)' }, titulo: { pt: 'Design', en: 'Design' },
       desc: { pt: 'Identidade visual, branding, direção de arte, comunicação, projetos editoriais e experiências gráficas.',
               en: 'Visual identity, branding, art direction, communication, editorial projects and graphic experiences.' },
