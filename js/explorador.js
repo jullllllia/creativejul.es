@@ -29,6 +29,7 @@
         { nome: 'creativejul.es', tipo: { pt: 'Site', en: 'Website' }, ano: '2026', link: 'processo-criativo.html', estrela: true, aqui: { pt: '[vc está aqui]', en: '[you are here]' } },
         { nome: 'site_wyoming.html', tipo: { pt: 'Site', en: 'Website' }, ano: '2026', link: 'projetos/wyoming.html' },
         { nome: 'portfolio_beatriz-grassi.html', tipo: { pt: 'Site', en: 'Website' }, ano: '2026', link: 'projetos/beatriz-grassi.html' },
+        { nome: 'site_gabrielle-martimiano.html', tipo: { pt: 'Site', en: 'Website' }, ano: '2026', link: 'projetos/gabrielle-martimiano.html' },
         { nome: 'aplicativos', tipo: { pt: 'Pasta de arquivos', en: 'File folder' }, ano: '—', pasta: 'C:\\aplicativos' } ] },
     { caminho: 'C:\\aplicativos', nivel: 1, rotulo: { pt: 'aplicativos', en: 'apps' }, titulo: { pt: 'Aplicativos', en: 'Apps' },
       desc: { pt: 'Apps que desenhei e programei do zero: da marca à interface, do banco de dados ao app instalado no celular.',
